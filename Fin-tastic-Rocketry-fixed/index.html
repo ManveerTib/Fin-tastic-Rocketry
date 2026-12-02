@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b12">
+  <meta name="description" content="Fin-tastic Rocketry is a student-led aerospace initiative designing competitive model rockets and expanding access to hands-on STEM education for DFW students.">
+  <title>Fin-tastic Rocketry | Engineering the Next Launch</title>
+  <link rel="icon" href="fin-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Fin-tastic Rocketry home" data-nav="home">
+        <img src="fin-mark.svg" alt="" class="brand-mark">
+        <span class="brand-copy"><strong>FIN-TASTIC</strong><small>ROCKETRY <i>///</i></small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="#about" data-nav="about">About</a>
+        <a href="#engineering" data-nav="engineering">Engineering</a>
+        <a href="#team" data-nav="team">Team</a>
+        <a href="#updates" data-nav="updates">Updates</a>
+        <a href="#support" data-nav="support">Support</a>
+        <a class="nav-cta" href="#get-involved" data-nav="get-involved">Get involved <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- HOME -->
+      <section class="page active" id="page-home" data-page="home" aria-labelledby="home-title">
+        <div class="hero noise">
+          <div class="hero-grid"></div>
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="live-dot"></span> STUDENT-LED AEROSPACE INITIATIVE <b>DFW, TEXAS</b></div>
+            <h1 id="home-title">MAKE ROOM<br>FOR <span class="text-gradient">LIFTOFF.</span></h1>
+            <p class="hero-lede">We design, build, and launch competitive model rockets—and work to make hands-on STEM education more accessible to students across the Dallas–Fort Worth area.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#engineering" data-nav="engineering">Explore our engineering <span>↗</span></a>
+              <a class="button button-ghost" href="#get-involved" data-nav="get-involved">Join the mission</a>
+            </div>
+            <div class="hero-footnote"><span class="mono">01 / 04</span><span class="footline"></span><span>DESIGN · TEST · LEARN · LAUNCH</span></div>
+          </div>
+          <div class="hero-art" aria-label="Stylized rocket illustration">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="rocket-glow"></div>
+            <svg class="hero-rocket" viewBox="0 0 360 620" role="img" aria-label="Original stylized model rocket illustration">
+              <defs>
+                <linearGradient id="rocketBody" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8fbff"/><stop offset=".48" stop-color="#aab8cb"/><stop offset="1" stop-color="#52677e"/></linearGradient>
+                <linearGradient id="rocketBlue" x1="0" x2="1"><stop stop-color="#34d8ff"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+                <linearGradient id="flame" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e9fbff"/><stop offset=".35" stop-color="#39cfff"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
+              </defs>
+              <path d="M180 30 C130 100 113 170 113 278 L113 450 L247 450 L247 278 C247 170 230 100 180 30Z" fill="url(#rocketBody)" stroke="#edf8ff" stroke-width="3"/>
+              <path d="M180 30 C158 80 147 135 145 196 L215 196 C213 135 202 80 180 30Z" fill="#f8fbff" opacity=".62"/>
+              <path d="M114 280 L55 395 L113 378 L135 449 L153 449 L153 280Z" fill="url(#rocketBlue)" stroke="#55d7ff" stroke-width="2"/>
+              <path d="M246 280 L305 395 L247 378 L225 449 L207 449 L207 280Z" fill="url(#rocketBlue)" stroke="#55d7ff" stroke-width="2"/>
+              <path d="M135 440 L225 440 L211 492 L149 492Z" fill="#203c5a"/>
+              <path d="M155 492 L205 492 L225 600 L180 558 L135 600Z" fill="url(#flame)"/>
+              <path d="M180 223 C157 223 141 242 141 265 C141 289 157 306 180 306 C203 306 219 289 219 265 C219 242 203 223 180 223Z" fill="#0b1d32" stroke="#2b9de7" stroke-width="8"/>
+              <circle cx="180" cy="265" r="27" fill="#8be7ff" opacity=".76"/><circle cx="180" cy="265" r="17" fill="#152c48"/>
+              <path d="M127 355 H233" stroke="#287ac2" stroke-width="7" opacity=".8"/><path d="M126 370 H234" stroke="#e9f5ff" stroke-width="2" opacity=".7"/>
+              <path d="M180 44 V205" stroke="#fff" stroke-width="3" opacity=".25"/>
+            </svg>
+            <div class="art-label label-top"><span>FR–01</span><small>CONCEPT VEHICLE</small></div>
+            <div class="art-label label-bottom"><span class="tiny-cross">+</span><small>BUILT TO LEARN</small></div>
+            <div class="coordinate mono">33° N<br>96° W</div>
+          </div>
+          <div class="hero-bottom"><span>INDEPENDENT · STUDENT-LED · DFW</span><span class="mono">FTR / 2027 CAMPAIGN</span></div>
+        </div>
+        <div class="ticker" aria-label="Our approach"><div class="ticker-track"><span>ENGINEER WITH PURPOSE</span><b>✳</b><span>LEARN BY BUILDING</span><b>✳</b><span>MAKE STEM MORE ACCESSIBLE</span><b>✳</b><span>ENGINEER WITH PURPOSE</span><b>✳</b><span>LEARN BY BUILDING</span><b>✳</b></div></div>
+        <div class="section section-intro">
+          <div class="section-kicker">[ THE MISSION ]</div>
+          <div class="intro-layout"><h2>Curiosity is the<br><span class="muted">starting point.</span></h2><div><p class="large-copy">Fin-tastic Rocketry is a youth-led aerospace initiative focused on turning classroom concepts into real engineering experience.</p><p>From early design decisions to test-day analysis, we use model rocketry as a platform for teamwork, experimentation, problem-solving, and community learning.</p><a class="text-link" href="#about" data-nav="about">Get to know us <span>↗</span></a></div></div>
+        </div>
+        <div class="section dark-section home-pillars">
+          <div class="section-heading"><div><div class="section-kicker">[ WHAT WE DO ]</div><h2>Engineering in<br><span class="muted">four dimensions.</span></h2></div><span class="side-note mono">01—04 / PILLARS</span></div>
+          <div class="pillar-grid">
+            <article class="pillar-card"><span class="card-index">01</span><div class="line-icon">⌁</div><h3>Design</h3><p>Translate a challenge into a thoughtful concept, evaluate trade-offs, and make intentional engineering decisions.</p><span class="card-arrow">↗</span></article>
+            <article class="pillar-card"><span class="card-index">02</span><div class="line-icon">◫</div><h3>Build</h3><p>Learn through hands-on construction, careful assembly, and collaborative problem-solving.</p><span class="card-arrow">↗</span></article>
+            <article class="pillar-card"><span class="card-index">03</span><div class="line-icon">⌖</div><h3>Test</h3><p>Use observation and data to understand performance, identify uncertainty, and improve the next iteration.</p><span class="card-arrow">↗</span></article>
+            <article class="pillar-card"><span class="card-index">04</span><div class="line-icon">✳</div><h3>Share</h3><p>Help more DFW students discover engineering through outreach, mentoring, and accessible STEM activities.</p><span class="card-arrow">↗</span></article>
+          </div>
+        </div>
+        <div class="section home-cta-band"><div><div class="section-kicker">[ OPEN INVITATION ]</div><h2>Good engineering<br>is a team sport.</h2></div><div><p>Students, mentors, educators, and community partners can all help move the mission forward.</p><a class="button button-primary" href="#get-involved" data-nav="get-involved">Find your place <span>↗</span></a></div></div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="page" id="page-about" data-page="about" aria-labelledby="about-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> WHO WE ARE / 01</div><h1 id="about-title">BUILT ON<br><span class="text-gradient">CURIOSITY.</span></h1><p>A student-led aerospace initiative using rocketry to make engineering tangible, collaborative, and accessible.</p><div class="hero-rule"></div></div>
+        <div class="section split-section"><div><div class="section-kicker">[ OUR STORY ]</div><h2>Big questions.<br><span class="muted">Real-world thinking.</span></h2></div><div class="prose"><p class="large-copy">Fin-tastic Rocketry exists to give students more opportunities to experience engineering beyond the page.</p><p>We bring together people interested in aerospace, design, physics, fabrication, data, and outreach. Our work centers on competitive model rocketry, but the skills extend much further: setting goals, documenting decisions, testing ideas, learning from results, and communicating technical work.</p><p>We are based in the Dallas–Fort Worth area and aim to expand access to hands-on STEM learning for local students.</p></div></div>
+        <div class="section blueprint-section"><div class="blueprint-copy"><div class="section-kicker">[ OUR NORTH STAR ]</div><h2>Make engineering<br><span class="muted">something you can do.</span></h2><p>We want students to see themselves as capable builders and problem-solvers—not just people who study how things work, but people who can test, improve, and create them.</p></div><div class="blueprint-art"><div class="blueprint-circle"></div><div class="blueprint-cross c1">+</div><div class="blueprint-cross c2">+</div><div class="blueprint-tag mono">FTR / MISSION 001</div><svg viewBox="0 0 300 300" aria-hidden="true"><path d="M150 25 C112 80 104 121 104 190 L196 190 C196 121 188 80 150 25Z"/><path d="M104 135 L62 222 L105 208 L120 258 L132 258 L132 135Z"/><path d="M196 135 L238 222 L195 208 L180 258 L168 258 L168 135Z"/><path d="M132 190 H168 V255 H132Z"/><circle cx="150" cy="125" r="21"/></svg></div></div>
+        <div class="section"><div class="section-kicker">[ OUR PRINCIPLES ]</div><div class="values-grid"><div><span>01</span><h3>Safety first</h3><p>Plan carefully, follow applicable safety codes, and treat every test as a responsibility.</p></div><div><span>02</span><h3>Evidence over ego</h3><p>Use data, documentation, and honest reflection to guide engineering decisions.</p></div><div><span>03</span><h3>Learn together</h3><p>Make room for different skills, perspectives, questions, and levels of experience.</p></div><div><span>04</span><h3>Share the opportunity</h3><p>Help more young people find a welcoming entry point into STEM.</p></div></div></div>
+        <div class="legal-note"><strong>Organization note</strong><p>Fin-tastic Rocketry is presented here as an independent, student-led project. The team has reported approval of an HCB project. This website does not represent the team as a separately incorporated nonprofit or independently recognized 501(c)(3). Any fiscal-sponsorship, donation, or tax-receipt details should be confirmed through the applicable HCB program and sponsoring entity.</p></div>
+      </section>
+
+      <!-- TEAM -->
+      <section class="page" id="page-team" data-page="team" aria-labelledby="team-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> PEOPLE BEHIND THE PROJECT / 02</div><h1 id="team-title">BUILT BY<br><span class="text-gradient">A TEAM.</span></h1><p>Great engineering comes from curious people who bring different strengths to the same challenge.</p><div class="hero-rule"></div></div>
+        <div class="section"><div class="section-heading"><div><div class="section-kicker">[ THE PEOPLE ]</div><h2>One mission.<br><span class="muted">Many perspectives.</span></h2></div><span class="side-note">TEAM ROSTER / COMING SOON</span></div><p class="section-lede">Team profiles will be added with each member’s permission. We want this page to reflect the people who actually design, build, document, and support the project—not placeholder biographies.</p>
+          <div class="team-placeholder-grid"><div class="profile-placeholder"><div class="profile-initial">F</div><span class="mono">STUDENT LEADERSHIP</span><h3>Leadership team</h3><p>Program coordination, planning, and team operations.</p><small>PROFILES TO BE ADDED</small></div><div class="profile-placeholder"><div class="profile-initial">E</div><span class="mono">ENGINEERING</span><h3>Design & build</h3><p>Research, CAD, construction, testing, and analysis.</p><small>PROFILES TO BE ADDED</small></div><div class="profile-placeholder"><div class="profile-initial">C</div><span class="mono">COMMUNITY</span><h3>Outreach & partnerships</h3><p>Student engagement, communications, and sponsor relations.</p><small>PROFILES TO BE ADDED</small></div></div>
+        </div>
+        <div class="section dark-section"><div class="section-kicker">[ GET INVOLVED ]</div><div class="cta-row"><div><h2>Bring your<br><span class="muted">point of view.</span></h2><p>You don't need to know everything about rockets to get started. Curiosity, reliability, and a willingness to learn matter.</p></div><a class="button button-primary" href="#get-involved" data-nav="get-involved">Meet the team <span>↗</span></a></div></div>
+      </section>
+
+      <!-- ENGINEERING -->
+      <section class="page" id="page-engineering" data-page="engineering" aria-labelledby="engineering-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> PROJECTS & ENGINEERING / 03</div><h1 id="engineering-title">THINK IT.<br><span class="text-gradient">TEST IT.</span></h1><p>From the first sketch to post-flight analysis, every stage is an opportunity to learn something measurable.</p><div class="hero-rule"></div></div>
+        <div class="section"><div class="section-heading"><div><div class="section-kicker">[ ENGINEERING WORKFLOW ]</div><h2>Iteration is<br><span class="muted">the process.</span></h2></div><a class="text-link" href="#technical" data-nav="technical">Technical details <span>↗</span></a></div>
+          <div class="workflow"><article><span class="workflow-num">01 / DEFINE</span><div class="workflow-symbol">⌕</div><h3>Understand the challenge</h3><p>Translate the competition goals and constraints into clear engineering requirements.</p></article><article><span class="workflow-num">02 / DESIGN</span><div class="workflow-symbol">◇</div><h3>Explore concepts</h3><p>Compare design options, document assumptions, and evaluate trade-offs before building.</p></article><article><span class="workflow-num">03 / BUILD</span><div class="workflow-symbol">⌁</div><h3>Make it real</h3><p>Apply careful fabrication, assembly, inspection, and team review.</p></article><article><span class="workflow-num">04 / EVALUATE</span><div class="workflow-symbol">⌖</div><h3>Learn from results</h3><p>Record observations, compare outcomes with expectations, and identify the next improvement.</p></article></div>
+        </div>
+        <div class="section dark-section"><div class="section-heading"><div><div class="section-kicker">[ DESIGN NOTEBOOK ]</div><h2>Work in<br><span class="muted">development.</span></h2></div><span class="side-note mono">PROJECT ARCHIVE / 2027</span></div><div class="gallery-grid"><article class="gallery-card"><div class="gallery-visual visual-airframe"><div class="schematic-lines"></div><div class="mini-rocket"></div><span class="visual-stamp mono">CONCEPT / 01</span></div><div class="gallery-caption"><div><span class="mono">01 — AIRFRAME</span><h3>Vehicle concept</h3></div><span class="status-pill">IN DEVELOPMENT</span></div><p>Early-stage concept work. Final geometry and specifications will be published after design review.</p></article><article class="gallery-card"><div class="gallery-visual visual-recovery"><div class="parachute"></div><span class="visual-stamp mono">CONCEPT / 02</span></div><div class="gallery-caption"><div><span class="mono">02 — RECOVERY</span><h3>Recovery concept</h3></div><span class="status-pill">TO BE UPDATED</span></div><p>Recovery-system documentation will include verified design decisions and test observations.</p></article><article class="gallery-card"><div class="gallery-visual visual-data"><div class="graph-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M8 124 C40 117 54 100 78 104 S116 75 141 81 S180 45 205 58 S255 25 290 18"/></svg><span class="visual-stamp mono">CONCEPT / 03</span></div><div class="gallery-caption"><div><span class="mono">03 — TEST DATA</span><h3>Flight analysis</h3></div><span class="status-pill">AWAITING DATA</span></div><p>Flight metrics and plots will be posted when collected, checked, and cleared for publication.</p></article></div><div class="section-tail"><span class="mono">ALL VISUALS ARE CONCEPTUAL PLACEHOLDERS</span><a class="text-link" href="#updates" data-nav="updates">Follow project updates <span>↗</span></a></div></div>
+      </section>
+
+      <!-- TECHNICAL -->
+      <section class="page" id="page-technical" data-page="technical" aria-labelledby="technical-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> TECHNICAL DOCUMENTATION / 04</div><h1 id="technical-title">SHOW YOUR<br><span class="text-gradient">WORK.</span></h1><p>A transparent engineering record: requirements, design rationale, test methods, observations, and lessons learned.</p><div class="hero-rule"></div></div>
+        <div class="section"><div class="section-kicker">[ TECHNICAL NOTEBOOK ]</div><h2>Document the<br><span class="muted">decisions, not just the result.</span></h2><p class="section-lede">This area is structured for technical materials as they become available. No performance figures or final design specifications have been published here yet.</p>
+          <div class="spec-table-wrap"><div class="spec-table-head"><span>DOCUMENT REGISTER</span><span class="mono">FTR / T-001</span></div><div class="spec-row"><span class="spec-id">T–01</span><div><strong>Mission requirements</strong><small>Competition constraints, success criteria, and design requirements.</small></div><span class="spec-status">TO BE ADDED</span></div><div class="spec-row"><span class="spec-id">T–02</span><div><strong>Vehicle configuration</strong><small>Verified dimensions, mass properties, and configuration records.</small></div><span class="spec-status">TO BE ADDED</span></div><div class="spec-row"><span class="spec-id">T–03</span><div><strong>Simulation & analysis</strong><small>Methods, assumptions, predicted performance, and uncertainty.</small></div><span class="spec-status">TO BE ADDED</span></div><div class="spec-row"><span class="spec-id">T–04</span><div><strong>Flight and recovery logs</strong><small>Launch conditions, observations, measured data, and post-flight review.</small></div><span class="spec-status">TO BE ADDED</span></div><div class="spec-row"><span class="spec-id">T–05</span><div><strong>Design revisions</strong><small>Change log explaining what changed and why.</small></div><span class="spec-status">TO BE ADDED</span></div></div>
+        </div>
+        <div class="section dark-section"><div class="section-heading"><div><div class="section-kicker">[ ENGINEERING STANDARD ]</div><h2>Clear methods.<br><span class="muted">Honest results.</span></h2></div></div><div class="values-grid technical-values"><div><span>A</span><h3>Traceability</h3><p>Link conclusions to the measurements, methods, and assumptions behind them.</p></div><div><span>B</span><h3>Reproducibility</h3><p>Record enough detail for another person to understand how a result was obtained.</p></div><div><span>C</span><h3>Revision history</h3><p>Preserve what changed, when it changed, and the evidence that motivated it.</p></div><div><span>D</span><h3>Safety review</h3><p>Share only materials reviewed for safe, responsible public communication.</p></div></div></div>
+      </section>
+
+      <!-- UPDATES -->
+      <section class="page" id="page-updates" data-page="updates" aria-labelledby="updates-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> FIELD NOTES / 05</div><h1 id="updates-title">THE WORK<br><span class="text-gradient">IN MOTION.</span></h1><p>Project milestones, build sessions, test-day reflections, and lessons from the process.</p><div class="hero-rule"></div></div>
+        <div class="section"><div class="section-heading"><div><div class="section-kicker">[ PROJECT LOG ]</div><h2>Latest from<br><span class="muted">the workbench.</span></h2></div><span class="side-note mono">UPDATES / 2027</span></div><div class="updates-empty"><div class="empty-orbit"><span>FTR</span></div><div><span class="status-pill">FIRST UPDATE COMING SOON</span><h3>Every launch starts<br>with a first entry.</h3><p>Project updates will appear here as the team documents real milestones. We will include dates, context, photos, and what we learned—rather than publish placeholder progress.</p><a class="text-link" href="#get-involved" data-nav="get-involved">Follow or contribute <span>↗</span></a></div></div>
+          <div class="update-template"><div class="section-kicker">[ UPDATE FORMAT ]</div><div class="template-line"><span class="mono">DATE / MILESTONE</span><span class="mono">01</span></div><p>What we set out to do → what happened → what the evidence shows → what we will do next.</p></div>
+        </div>
+      </section>
+
+      <!-- SUPPORT / SPONSORS -->
+      <section class="page" id="page-support" data-page="support" aria-labelledby="support-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> PARTNERSHIPS & SUPPORT / 06</div><h1 id="support-title">BACK THE<br><span class="text-gradient">BUILDERS.</span></h1><p>Help students turn curiosity into hands-on engineering experience.</p><div class="hero-rule"></div></div>
+        <div class="section split-section"><div><div class="section-kicker">[ WHY PARTNER ]</div><h2>Invest in<br><span class="muted">learning by doing.</span></h2></div><div class="prose"><p class="large-copy">A strong aerospace project takes more than a good idea. It takes materials, tools, time, mentorship, and a community willing to make room for young engineers.</p><p>Support from local businesses, STEM organizations, educators, and individuals can help the team build responsibly and make outreach opportunities more accessible to DFW students.</p><div class="button-row"><a class="button button-primary" href="#get-involved" data-nav="get-involved">Start a conversation <span>↗</span></a><a class="text-link" href="#donate" data-nav="donate">Donation information <span>↗</span></a></div></div>
+        <div class="section dark-section"><div class="section-kicker">[ WAYS TO HELP ]</div><div class="support-grid"><article><span class="support-icon">◈</span><h3>Financial support</h3><p>Help cover eligible project costs, materials, testing, and access to STEM activities.</p></article><article><span class="support-icon">⌘</span><h3>In-kind donations</h3><p>Provide materials, tools, workspace, software access, or other project resources.</p></article><article><span class="support-icon">✳</span><h3>Mentorship</h3><p>Share experience in engineering, fabrication, safety, project management, or communications.</p></article><article><span class="support-icon">◎</span><h3>Outreach partners</h3><p>Help host demonstrations, workshops, and welcoming entry points into STEM.</p></article></div></div>
+        <div class="section sponsor-band"><div><div class="section-kicker">[ PARTNER WITH FTR ]</div><h2>Let's make<br><span class="muted">the next step possible.</span></h2><p>We can provide a project overview and discuss potential support, alignment, and recognition opportunities.</p></div><div class="sponsor-cta"><div class="sponsor-placeholder">YOUR ORGANIZATION<br><span>COULD BE HERE</span></div><a class="button button-primary" href="#get-involved" data-nav="get-involved">Discuss sponsorship <span>↗</span></a></div></div>
+        <div class="legal-note"><strong>About donations and tax treatment</strong><p>Fin-tastic Rocketry reports having an approved HCB project. Do not assume that a contribution is tax-deductible or that this project is itself a 501(c)(3). Donors should use only an official HCB payment page and confirm the applicable fiscal-sponsorship and receipt terms before contributing. A donation link will be added after it is verified.</p></div>
+      </section>
+
+      <!-- DONATE -->
+      <section class="page" id="page-donate" data-page="donate" aria-labelledby="donate-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> SUPPORT THE MISSION / 07</div><h1 id="donate-title">FUEL THE<br><span class="text-gradient">POSSIBLE.</span></h1><p>Your support can help make hands-on aerospace learning more accessible to students.</p><div class="hero-rule"></div></div>
+        <div class="section donation-layout"><div><div class="section-kicker">[ CONTRIBUTE ]</div><h2>Every resource<br><span class="muted">moves learning forward.</span></h2><p class="large-copy">Contributions may help support project materials, tools, testing, documentation, and student outreach—subject to the approved project budget and applicable HCB terms.</p><p>Use the official contribution link only after it has been supplied and verified by the project administrator. We will not collect payment information directly on this website.</p><div class="donation-action" id="donationAction"><span class="status-pill">PAYMENT LINK NOT YET CONNECTED</span><p>The official HCB contribution link will appear here once configured.</p></div></div><aside class="funds-card"><span class="mono">FTR / ACCOUNTABILITY</span><h3>Clarity matters.</h3><p>We plan to publish periodic summaries explaining how project funds and in-kind support are used.</p><div class="funds-line"><span>Project budget</span><b>TO BE PUBLISHED</b></div><div class="funds-line"><span>Spending summaries</span><b>TO BE PUBLISHED</b></div><div class="funds-line"><span>In-kind support</span><b>TO BE PUBLISHED</b></div><small>Financial reporting will be added after records are available and reviewed.</small></aside></div>
+        <div class="legal-note"><strong>Important</strong><p>Fin-tastic Rocketry is an approved HCB project according to the team. This page does not claim that Fin-tastic Rocketry is a separately incorporated nonprofit or that contributions are tax-deductible. Confirm the legal recipient, fees, restrictions, and receipt availability directly through the official HCB payment flow before donating.</p></div>
+      </section>
+
+      <!-- OUTREACH -->
+      <section class="page" id="page-outreach" data-page="outreach" aria-labelledby="outreach-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> COMMUNITY / 08</div><h1 id="outreach-title">OPEN THE<br><span class="text-gradient">HORIZON.</span></h1><p>Our ambition goes beyond a rocket: help more DFW students experience the excitement of making, testing, and learning.</p><div class="hero-rule"></div></div>
+        <div class="section"><div class="section-kicker">[ COMMUNITY IMPACT ]</div><h2>Make STEM feel<br><span class="muted">within reach.</span></h2><p class="section-lede">Community outreach is a core part of the mission. The activities below are planned opportunities, not a claim of completed events.</p><div class="outreach-grid"><article class="outreach-card"><div class="outreach-num">01</div><div><span class="mono">HANDS-ON LEARNING</span><h3>Build workshops</h3><p>Introduce students to engineering design through safe, age-appropriate, guided activities.</p><span class="status-pill">PLANNED INITIATIVE</span></div></article><article class="outreach-card"><div class="outreach-num">02</div><div><span class="mono">STUDENT ACCESS</span><h3>Peer mentorship</h3><p>Help students find beginner-friendly ways to explore aerospace, CAD, physics, and fabrication.</p><span class="status-pill">PLANNED INITIATIVE</span></div></article><article class="outreach-card"><div class="outreach-num">03</div><div><span class="mono">COMMUNITY CONNECTION</span><h3>STEM demonstrations</h3><p>Collaborate with schools and community organizations on engaging educational demonstrations.</p><span class="status-pill">PLANNED INITIATIVE</span></div></article></div></div>
+        <div class="section dark-section"><div class="cta-row"><div><div class="section-kicker">[ WORK WITH US ]</div><h2>Bring a STEM<br><span class="muted">idea to life.</span></h2><p>Have a classroom, club, or community group interested in an activity? Tell us what you have in mind.</p></div><a class="button button-primary" href="#get-involved" data-nav="get-involved">Connect with us <span>↗</span></a></div></div>
+      </section>
+
+      <!-- GET INVOLVED / CONTACT -->
+      <section class="page" id="page-get-involved" data-page="get-involved" aria-labelledby="involved-title">
+        <div class="page-hero compact-hero"><div class="eyebrow"><span class="live-dot"></span> CONTACT & PARTICIPATION / 09</div><h1 id="involved-title">YOUR NEXT<br><span class="text-gradient">MOVE.</span></h1><p>Join the team, share your expertise, support the project, or help bring STEM experiences to more students.</p><div class="hero-rule"></div></div>
+        <div class="section contact-layout"><div><div class="section-kicker">[ START HERE ]</div><h2>There is room<br><span class="muted">on this mission.</span></h2><p class="large-copy">Tell us how you'd like to get involved. We'll use your note to understand what you're interested in and follow up when official contact details are connected.</p><div class="contact-options"><div><span class="contact-symbol">↗</span><div><strong>Prospective members</strong><small>Ask about eligibility, time commitment, and ways to contribute.</small></div></div><div><span class="contact-symbol">◇</span><div><strong>Mentors & sponsors</strong><small>Share expertise, resources, or partnership ideas.</small></div></div><div><span class="contact-symbol">✳</span><div><strong>Schools & community groups</strong><small>Explore workshops and outreach collaborations.</small></div></div></div></div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-top"><span class="mono">FTR / CONTACT FORM</span><span class="form-required">* REQUIRED</span></div>
+            <label>Your name *<input name="name" autocomplete="name" required placeholder="Name"></label>
+            <label>Email address *<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+            <label>I'm reaching out as… *<select name="interest" required><option value="" disabled selected>Select one</option><option>Prospective student member</option><option>Parent or guardian</option><option>Mentor / aerospace professional</option><option>Potential sponsor</option><option>Educator / community organization</option><option>Other</option></select></label>
+            <label>Message *<textarea name="message" rows="5" required placeholder="Tell us a little about what you're interested in."></textarea></label>
+            <button type="submit" class="button button-primary form-submit">Prepare message <span>↗</span></button>
+            <p class="form-note" id="formStatus" aria-live="polite">This prototype does not store or transmit submissions. Configure an official contact email in config.js to enable email handoff.</p>
+          </form>
+        </div>
+        <div class="section join-band"><div><div class="section-kicker">[ STUDENT INTEREST ]</div><h2>Curious about<br><span class="muted">rocketry?</span></h2><p>Use the contact form to introduce yourself. A formal application process can be connected when the team is ready to accept applicants.</p></div><div class="join-stat"><strong>DFW</strong><span>OUR COMMUNITY</span><small>Dallas–Fort Worth, Texas</small></div></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top"><a class="brand" href="#home" data-nav="home"><img src="fin-mark.svg" alt="" class="brand-mark"><span class="brand-copy"><strong>FIN-TASTIC</strong><small>ROCKETRY <i>///</i></small></span></a><p>Engineering the next generation<br>of curious problem-solvers.</p><a href="#home" data-nav="home" class="back-top">BACK TO TOP ↑</a></div>
+      <div class="footer-pages" aria-label="All website sections"><a href="#home" data-nav="home">Home</a><a href="#about" data-nav="about">About</a><a href="#team" data-nav="team">Our Team</a><a href="#engineering" data-nav="engineering">Projects & Engineering</a><a href="#technical" data-nav="technical">Technical Details</a><a href="#updates" data-nav="updates">Progress / News</a><a href="#support" data-nav="support">Sponsors</a><a href="#donate" data-nav="donate">Donations</a><a href="#outreach" data-nav="outreach">Community Outreach</a><a href="#get-involved" data-nav="get-involved">Contact / Get Involved</a></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> FIN-TASTIC ROCKETRY</span><span>INDEPENDENT · STUDENT-LED · DFW, TX</span><span class="footer-legal">HCB PROJECT · ORGANIZATION STATUS DETAILS</span></div>
+      <p class="footer-disclaimer">Fin-tastic Rocketry is presented as a student-led project. HCB project approval does not, by itself, establish that this project is an independently incorporated nonprofit or that contributions are tax-deductible. Verify sponsorship and donation details through official channels.</p>
+    </footer>
+  </div>
+</body>
+</html>
